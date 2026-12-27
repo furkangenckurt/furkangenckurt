@@ -1,16 +1,17 @@
-## Hi there 👋
+### Merhaba, ben Furkan 👋
 
-<!--
-**furkangenckurt/furkangenckurt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Doğuş Üniversitesi Bilgisayar Programcılığı öğrencisiyim. Web ve mobil ürünleri baştan sona geliştiriyorum; bir fikri canlı bir ürüne dönüştürüp gerçek kullanıcılarla büyütmeyi seviyorum.
 
-Here are some ideas to get you started:
+#### 🚀 Projeler
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[GNCScout](https://gncscout.com)** — Futbol scouting ve analiz platformu  
+Scout'ların oyuncu raporu paylaştığı topluluk platformu. Rapor akışı, transfer merkezi, oyuncu karşılaştırma ve lig simülasyonu modülleri içeriyor. PHP ve MySQL ile geliştirildi.
+
+**[MinaStudy](https://minastudy.com)** — Öğrenciler için çalışma planlama uygulaması  
+YKS öğrencilerine seviyesine ve hedefine göre haftalık çalışma programı oluşturuyor, deneme sonuçlarını takip ediyor. Öğrenci, veli ve öğretmen panelleri var. Next.js ile geliştirildi.
+
+**Restoran web siteleri ve QR sipariş sistemi** — Ticari projeler  
+Yemek sektöründeki işletmeler için aktif kullanılan dijital menülü web siteleri ve yönetim panelli bir QR sipariş sistemi.
+
+#### 🛠️ Teknolojiler
+PHP · MySQL · JavaScript · Next.js · HTML5 · CSS3 · Java
